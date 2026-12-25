@@ -3,8 +3,10 @@
 
 using FluentFlyout.Classes;
 using FluentFlyout.Classes.Settings;
+using FluentFlyoutWPF.Classes.Services;
 using FluentFlyoutWPF.Classes.Utils;
 using FluentFlyoutWPF.Pages;
+using FluentFlyoutWPF.Windows;
 using System.Text.RegularExpressions;
 using System.Windows;
 using System.Windows.Controls;
@@ -264,6 +266,27 @@ public partial class SettingsWindow : FluentWindow
         };
 
         BuildSearchItems();
+
+        var settings = SettingsManager.Current;
+        if (ChangelogService.HasUnseenUpdate(settings.LastKnownVersion, settings.LastViewedChangelogVersion))
+        {
+            var changelogWindow = new ChangelogWindow(settings.LastViewedChangelogVersion, settings.LastKnownVersion)
+            {
+                Owner = this
+            };
+            changelogWindow.Show();
+        }
+        else
+        {
+            try
+            {
+                await LicenseManager.Instance.ShowReviewPromptIfEligibleAsync(this);
+            }
+            catch (Exception ex)
+            {
+                Logger.Error(ex, "Error showing review prompt");
+            }
+        }
     }
 
 

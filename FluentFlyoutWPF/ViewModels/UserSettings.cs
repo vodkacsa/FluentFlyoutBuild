@@ -222,6 +222,12 @@ public partial class UserSettings : ObservableObject
     public partial bool LockKeysScrollEnabled { get; set; }
 
     /// <summary>
+    /// Lock keys flyout position on screen. 0 = Default (bottom center), 1-6 = same order as Position (0-5)
+    /// </summary>
+    [ObservableProperty]
+    public partial int LockKeysPosition { get; set; }
+
+    /// <summary>
     /// Lock keys flyout display duration (milliseconds)
     /// </summary>
 
@@ -272,6 +278,12 @@ public partial class UserSettings : ObservableObject
     public partial bool MediaFlyoutVolumeKeysExcluded { get; set; }
 
     /// <summary>
+    /// Use the keyboard hook to activate media and volume flyouts
+    /// </summary>
+    [ObservableProperty]
+    public partial bool MediaVolumeFlyoutKeyboardHookEnabled { get; set; }
+
+    /// <summary>
     /// Use symbol-style tray icon
     /// </summary>
     [ObservableProperty]
@@ -307,6 +319,24 @@ public partial class UserSettings : ObservableObject
     /// </summary>
     [ObservableProperty]
     public partial string LastKnownVersion { get; set; }
+
+    /// <summary>
+    /// Last app version whose changelog was successfully opened.
+    /// </summary>
+    [ObservableProperty]
+    public partial string LastViewedChangelogVersion { get; set; }
+
+    /// <summary>
+    /// True once settings were opened while premium was owned (arms the review prompt for the next open)
+    /// </summary>
+    [ObservableProperty]
+    public partial bool ReviewPromptArmed { get; set; }
+
+    /// <summary>
+    /// True once the review prompt has been answered or dismissed; never shown again
+    /// </summary>
+    [ObservableProperty]
+    public partial bool ReviewPromptShown { get; set; }
 
     /// <summary>
     /// Show seekbar if the player supports it
@@ -474,6 +504,12 @@ public partial class UserSettings : ObservableObject
     public partial bool TaskbarWidgetShowPauseOverlay { get; set; }
 
     /// <summary>
+    /// Gets or sets whether the media player's icon is shown on the taskbar widget album art.
+    /// </summary>
+    [ObservableProperty]
+    public partial bool TaskbarWidgetShowMediaPlayerIcon { get; set; }
+
+    /// <summary>
     /// Whether taskbar widget controls (pause, previous, next) are enabled.
     /// </summary>
     [ObservableProperty]
@@ -484,6 +520,12 @@ public partial class UserSettings : ObservableObject
     /// </summary>
     [ObservableProperty]
     public partial int TaskbarWidgetControlsPosition { get; set; }
+
+    /// <summary>
+    /// Taskbar widget seekbar presentation. 0: Off, 1: Bottom line, 2: Cover progress.
+    /// </summary>
+    [ObservableProperty]
+    public partial int TaskbarWidgetSeekbarMode { get; set; }
 
     /// <summary>
     /// Gets or sets a value indicating whether the taskbar widget should play animations.
@@ -789,12 +831,14 @@ public partial class UserSettings : ObservableObject
         MediaFlyoutEnabled = true;
         MediaFlyoutAlwaysDisplay = false;
         MediaFlyoutVolumeKeysExcluded = false;
+        MediaVolumeFlyoutKeyboardHookEnabled = true;
         NIconSymbol = false;
         NIconHide = false;
         DisableIfFullscreen = true;
         LockKeysBoldUi = false;
         LockKeysMonitorPreference = 0;
         LastKnownVersion = string.Empty;
+        LastViewedChangelogVersion = string.Empty;
         SeekbarEnabled = false;
         PauseOtherSessionsEnabled = false;
         PinnedSessionId = string.Empty;
@@ -817,8 +861,10 @@ public partial class UserSettings : ObservableObject
         TaskbarWidgetHideCompletely = false;
         TaskbarWidgetFixedWidth = false;
         TaskbarWidgetShowPauseOverlay = true;
+        TaskbarWidgetShowMediaPlayerIcon = true;
         TaskbarWidgetControlsEnabled = false;
         TaskbarWidgetControlsPosition = 1;
+        TaskbarWidgetSeekbarMode = 0;
         TaskbarWidgetAnimated = true;
         TaskbarWidgetScrollingEnabled = false;
         TaskbarWidgetScrollVolumeMode = 1;
@@ -979,6 +1025,12 @@ public partial class UserSettings : ObservableObject
         UpdateTaskbar();
     }
 
+    partial void OnTaskbarWidgetAutoHideChanged(bool oldValue, bool newValue)
+    {
+        if (oldValue == newValue || _initializing) return;
+        UpdateTaskbar();
+    }
+
     partial void OnTaskbarWidgetHideCompletelyChanged(bool oldValue, bool newValue)
     {
         if (oldValue == newValue || _initializing) return;
@@ -997,6 +1049,12 @@ public partial class UserSettings : ObservableObject
         UpdateTaskbar();
     }
 
+    partial void OnTaskbarWidgetShowMediaPlayerIconChanged(bool oldValue, bool newValue)
+    {
+        if (oldValue == newValue || _initializing) return;
+        UpdateTaskbar();
+    }
+
     partial void OnTaskbarWidgetControlsEnabledChanged(bool oldValue, bool newValue)
     {
         if (oldValue == newValue || _initializing) return;
@@ -1009,6 +1067,12 @@ public partial class UserSettings : ObservableObject
 
         MainWindow mainWindow = (MainWindow)Application.Current.MainWindow;
         mainWindow.taskbarWindow?.Widget?.ReorderControls();
+    }
+
+    partial void OnTaskbarWidgetSeekbarModeChanged(int oldValue, int newValue)
+    {
+        if (oldValue == newValue || _initializing) return;
+        UpdateTaskbar();
     }
 
     partial void OnTaskbarVisualizerPositionChanged(int oldValue, int newValue)
@@ -1086,6 +1150,8 @@ public partial class UserSettings : ObservableObject
     {
         if (oldValue == newValue || _initializing) return;
         BitmapHelper.GetDominantColors(1);
+        MainWindow mainWindow = (MainWindow)Application.Current.MainWindow;
+        mainWindow.taskbarWindow?.Widget?.UpdateCoverProgressColor();
     }
 
     partial void OnAppFilteringEnabledChanged(bool oldValue, bool newValue)
