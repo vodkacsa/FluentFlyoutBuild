@@ -2,6 +2,11 @@ name: Build personal FluentFlyout release
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - 'FluentFlyoutMSIX/Package.appxmanifest'
 
 permissions:
   contents: write
