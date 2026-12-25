@@ -2,6 +2,11 @@ name: Build personal FluentFlyout release
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - 'FluentFlyoutMSIX/Package.appxmanifest'
 
 permissions:
   contents: write
@@ -10,8 +15,8 @@ jobs:
   release:
     runs-on: windows-latest
     env:
-      APP_VERSION: 2.16.1.1
-      RELEASE_TAG: v2.16.1-pc.2
+      APP_VERSION: 2.18.1.1
+      RELEASE_TAG: v2.18.1-pc.1
 
     steps:
       - name: Check out source
@@ -97,9 +102,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           @'
-          FluentFlyout 2.16.1.1 x64, built from the latest main-repository source.
+          FluentFlyout 2.18.1.1 x64, built from upstream FluentFlyout v2.18.1 source.
 
-          This package keeps the FluentFlyout package name and publisher and is intended to update a GitHub-installed 2.13.1 copy. It uses a new self-signed certificate. Download the installer zip, extract it, and run FluentFlyout_Installer.bat; approve the certificate installation prompt. GitHub builds require manual updates.
+          This package keeps the FluentFlyout package name and publisher and is intended to update an existing GitHub-installed FluentFlyout copy. It uses a new self-signed certificate. Download the installer zip, extract it, and run FluentFlyout_Installer.bat; approve the certificate installation prompt. GitHub builds require manual updates.
           '@ | Set-Content -Path release-notes.txt
           gh release create $env:RELEASE_TAG $env:RELEASE_ZIP `
             --target $env:GITHUB_SHA `
