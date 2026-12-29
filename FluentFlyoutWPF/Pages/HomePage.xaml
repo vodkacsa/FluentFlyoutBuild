@@ -326,8 +326,11 @@
                             </StackPanel>
                         </ui:InfoBar>
 
-                        <!-- GitHub Version InfoBar -->
-                        <ui:InfoBar Grid.Row="1" Title="{DynamicResource PremiumGitHubMessage}" IsOpen="True" Severity="Informational" IsClosable="False" Visibility="{Binding IsStoreVersion, Converter={StaticResource BoolToCollapsedVisibleConverter}}" />
+                        <!-- Repository link for non-Store builds -->
+                        <ui:Anchor Grid.Row="1" Content="{DynamicResource StarRepoMessage}"
+                                   NavigateUri="https://github.com/vodkacsa/FluentFlyoutBuild"
+                                   Icon="{ui:SymbolIcon Star24}" HorizontalAlignment="Left"
+                                   Visibility="{Binding IsStoreVersion, Converter={StaticResource BoolToCollapsedVisibleConverter}}" />
                     </StackPanel>
                 </ui:CardControl.Header>
             </ui:CardControl>
