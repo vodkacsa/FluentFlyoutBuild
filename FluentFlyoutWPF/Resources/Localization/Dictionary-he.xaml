@@ -97,7 +97,7 @@
 הערה: כפרויקט קוד פתוח, אפשרויות אלו זמינות גם בחינם דרך התקנה ידנית מ-GitHub. ההבדל הוא שאם עושים כך, העדכונים וההתקנה צריכים להתבצע באופן ידני.</system:String>
     <system:String x:Key="PremiumLockedMessage">תכונה זו היא חלק מחבילת הפרימיום</system:String>
     <system:String x:Key="PremiumUnlockedMessage">תכונות הפרימיום פתוחות. תודה על התמיכה שלך!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">תכונות הפרימיום פתוחות עבור גרסאות GitHub/התקנות ידניות</system:String>
+    <system:String x:Key="StarRepoMessage">נשמח אם תעניקו למאגר כוכב ב-GitHub</system:String>
     <system:String x:Key="UnlockPremiumButton">פתיחת פרימיום</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">‍פרימיום נפתח בהצלחה!</system:String>
     <system:String x:Key="PremiumPurchaseFailed">הרכישה נכשלה. אנא נסה שוב.</system:String>

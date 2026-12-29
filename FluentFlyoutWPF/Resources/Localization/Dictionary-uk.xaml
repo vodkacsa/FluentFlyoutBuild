@@ -139,7 +139,7 @@
 Примітка: Цей проєкт має відкритий код, тому ці фукції також доступні безкоштовно через ручну установку з GitHub. Єдина нюанс - оновлення та встановлення програми доведеться робити самостійно.</system:String>
     <system:String x:Key="PremiumLockedMessage">Ця функція є преміальною</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Преміальні функції розблоковані. Дякую за вашу підтримку!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">Преміальні функції розблоковані для версій з GitHub або зібраних самостійно</system:String>
+    <system:String x:Key="StarRepoMessage">Будь ласка, поставте зірочку репозиторію на GitHub</system:String>
     <system:String x:Key="UnlockFullExperienceText">Відкрийте для себе повні можливості FluentFlyout:</system:String>
     <system:String x:Key="AcrylicBlurOpacityPerk">Налаштувати ефект розмиття «Акрил»</system:String>
     <system:String x:Key="HideTrayIconPerk">Сховати іконку в треї</system:String>

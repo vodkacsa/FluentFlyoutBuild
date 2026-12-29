@@ -53,7 +53,7 @@ ukrywa powtarzanie, odtwarzanie losowe oraz informacje o odtwarzaczu</system:Str
 Uwaga: Jako projekt open-source, te funkcje są również dostępne za darmo poprzez instalację z GitHub, jednak wiąże się to z koniecznością ręcznego przeprowadzania instalacji i aktualizacji.</system:String>
     <system:String x:Key="PremiumLockedMessage">Ta funkcja jest częścią pakietu premium</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Odblokowano funkcje premium. Dziękujemy za wsparcie!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">Funkcje premium są odblokowane dla wersji z GitHub lub skompilowanych samodzielnie</system:String>
+    <system:String x:Key="StarRepoMessage">Proszę, daj repozytorium gwiazdkę na GitHubie</system:String>
     <system:String x:Key="UnlockPremiumButton">Odblokuj Premium</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">Premium odblokowane pomyślnie!</system:String>
     <system:String x:Key="PremiumPurchaseFailed">Zakup nie powiódł się. Proszę spróbować ponownie.</system:String>

@@ -116,7 +116,7 @@ Note: As an open-source project, these features are also available for free via 
     <System:String x:Key="PremiumUnlockedMessage">Premium features unlocked. Thank you for your support!</System:String>
     <System:String x:Key="SupporterTitle">Supporter</System:String>
     <System:String x:Key="SupporterDescription">Thank you!</System:String>
-    <System:String x:Key="PremiumGitHubMessage">Premium features are unlocked for GitHub/self-compiled versions</System:String>
+    <System:String x:Key="StarRepoMessage">Please star the repo on GitHub</System:String>
     <System:String x:Key="UnlockPremiumButton">Unlock Premium</System:String>
     <System:String x:Key="PremiumPurchaseSuccess">Premium unlocked successfully!</System:String>
     <System:String x:Key="ReviewPromptTitle">Enjoying FluentFlyout?</System:String>

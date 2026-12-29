@@ -45,7 +45,7 @@ verbirgt autom. Wiederholung, Shuffle und Player-Information</system:String>
 Anmerkung: Als Open-Source-Projekt sind diese Funktionen auch kostenlos verfügbar, wenn Du das manuelle Installationsprogramm auf GitHub nutzt. Der einzige Nachteil besteht darin, dass dabei Aktualisierungen sowie die erstmalige Installation manuell durchgeführt werden müssen.</system:String>
     <system:String x:Key="PremiumLockedMessage">Diese Funktion ist Teil des Premium-Pakets</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Die Premium-Funktionen wurden freigeschaltet. Vielen Dank für Ihre Unterstützung!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">Premium-Funktionen sind in der Version auf GitHub sowie in selbst kompilierten Versionen bereits freigeschaltet</system:String>
+    <system:String x:Key="StarRepoMessage">Gib dem Repository auf GitHub bitte einen Stern</system:String>
     <system:String x:Key="TrayIcon_SettingsOption">Einstellungen</system:String>
     <system:String x:Key="TrayIcon_ReportBugOption">Fehler melden</system:String>
     <system:String x:Key="TrayIcon_QuitOption">FluentFlyout beenden</system:String>

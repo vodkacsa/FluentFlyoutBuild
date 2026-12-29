@@ -58,7 +58,7 @@ menyembunyikan tombol ulangi (repeat), acak (shuffle), serta informasi pemutar</
 Catatan: Sebagai proyek open-source, fitur-fitur ini juga tersedia secara gratis melalui installer manual di GitHub. Satu-satunya perbedaan adalah pembaruan dan instalasi harus dilakukan secara manual.</system:String>
     <system:String x:Key="PremiumLockedMessage">Fitur ini merupakan bagian dari paket premium</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Fitur premium telah di buka. Terima kasih atas dukungan anda!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">Fitur Premium sudah terbuka untuk versi GitHub atau di-compiled sendiri</system:String>
+    <system:String x:Key="StarRepoMessage">Tolong beri bintang pada repositori ini di GitHub</system:String>
     <system:String x:Key="UnlockPremiumButton">Buka Premium</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">Premium sukses dibuka!</system:String>
     <system:String x:Key="PremiumPurchaseFailed">Pembelian gagal. Coba lagi.</system:String>

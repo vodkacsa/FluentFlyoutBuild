@@ -138,7 +138,7 @@ ou avalie na Microsoft Store!</system:String>
 Nota: Como um projeto de código aberto, esses recursos também estão disponíveis gratuitamente por meio do instalador manual no GitHub. A única diferença é que as atualizações e a instalação precisam ser feitas manualmente.</system:String>
     <system:String x:Key="PremiumLockedMessage">Este recurso faz parte do pacote premium</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Recursos premium desbloqueados. Obrigado pelo seu apoio!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">Os recursos premium estão desbloqueados nas versões do GitHub ou compiladas manualmente</system:String>
+    <system:String x:Key="StarRepoMessage">Por favor, dê uma estrela ao repositório no GitHub</system:String>
     <system:String x:Key="UnlockPremiumButton">Desbloquear Premium</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">Premium desbloqueado com sucesso!</system:String>
     <system:String x:Key="PremiumPurchaseFailed">A compra falhou. Tente novamente.</system:String>

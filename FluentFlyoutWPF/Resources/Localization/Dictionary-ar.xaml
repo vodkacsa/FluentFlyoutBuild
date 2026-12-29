@@ -136,7 +136,7 @@
 ملاحظة: كون المشروع مفتوح المصدر، فإن هذه الميزات متاحة أيضًا مجانًا عبر أداة التثبيت اليدوي على GitHub. المقابل الوحيد هو أن التحديثات والتثبيت يجب أن يتمّا يدويًا.</system:String>
     <system:String x:Key="PremiumLockedMessage">هذه الميزة ضمن الميزات الخاصة</system:String>
     <system:String x:Key="PremiumUnlockedMessage">فُتحت الميزات الخاصة. شكراً لدعمك!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">الميزات الخاصة مفتوحة مسبقاً لنسخ GitHub/المبنية ذاتياً</system:String>
+    <system:String x:Key="StarRepoMessage">يرجى إضافة نجمة إلى المستودع على GitHub</system:String>
     <system:String x:Key="UnlockPremiumButton">إحصل على الميزات الخاصة</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">تم فتح الميزات الخاصة!</system:String>
     <system:String x:Key="PremiumPurchaseFailed">فشلت عملية الشراء، يرجى المحاولة مرة أخرى.</system:String>

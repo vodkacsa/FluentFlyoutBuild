@@ -122,7 +122,7 @@
 注意：作為一個開源專案，這些功能也可以透過 GitHub 的手動安裝免費使用。唯一的差別是更新與安裝需要手動操作。</system:String>
     <system:String x:Key="PremiumLockedMessage">此功能屬於高級版的專屬</system:String>
     <system:String x:Key="PremiumUnlockedMessage">高級版已解鎖，感謝你的支持！</system:String>
-    <system:String x:Key="PremiumGitHubMessage">GitHub 或自行編譯版本的高級版已解鎖</system:String>
+    <system:String x:Key="StarRepoMessage">請在 GitHub 上為此儲存庫加星號</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">高級功能已成功解鎖！</system:String>
     <system:String x:Key="PremiumPurchaseFailed">購買失敗，請再試一次。</system:String>
     <system:String x:Key="PremiumPurchaseCancelled">購買已取消。</system:String>

@@ -113,7 +113,7 @@ verbergt herhalen, shuffle en spelerinfo</system:String>
     <system:String x:Key="PremiumFeatureTitle">Premium-functie</system:String>
     <system:String x:Key="PremiumLockedMessage">Deze functie is deel van het Premiumpakket</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Premium-functies ontgendeld. Bedankt voor uw steun!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">Premium-functies zijn ontgrendeld voor Github/zelf samengestelde versies</system:String>
+    <system:String x:Key="StarRepoMessage">Geef de repository op GitHub een ster</system:String>
     <system:String x:Key="UnlockPremiumButton">Ontgrendel Premium</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">Premium succesvol ontgrendeld!</system:String>
     <system:String x:Key="PremiumPurchaseFailed">Aankoop mislukt. Probeer het alstublieft opnieuw.</system:String>

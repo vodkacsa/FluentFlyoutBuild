@@ -64,7 +64,7 @@ nasconde ripeti, riproduzione casuale e le informazioni del player</system:Strin
 Nota: essendo un progetto open-source, queste funzionalità sono comunque disponibili gratuitamente con l’installazione manuale su GitHub. Ma aggiornamenti e installazione devono essere gestiti manualmente.</system:String>
     <system:String x:Key="PremiumLockedMessage">Questa funzionalità fa parte del pacchetto premium</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Funzionalità premium sbloccate. Grazie del tuo supporto!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">Le funzionalità premium sono sbloccate per le versioni di GitHub o auto compilate</system:String>
+    <system:String x:Key="StarRepoMessage">Lascia una stella al repository su GitHub</system:String>
     <system:String x:Key="UnlockPremiumButton">Sblocca Premium</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">Premium sbloccato con successo!</system:String>
     <system:String x:Key="PremiumPurchaseFailed">Acquisto fallito. Riprova per favore.</system:String>

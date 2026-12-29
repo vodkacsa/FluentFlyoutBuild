@@ -55,7 +55,7 @@
     <system:String x:Key="PremiumFeatureTitle">プレミアム機能</system:String>
     <system:String x:Key="PremiumLockedMessage">この機能はプレミアムパッケージの一部です</system:String>
     <system:String x:Key="PremiumUnlockedMessage">プレミアム機能が解除されました。ご支援ありがとうございます！</system:String>
-    <system:String x:Key="PremiumGitHubMessage">プレミアム機能は、GitHub版またはセルフコンパイル版で解除されています</system:String>
+    <system:String x:Key="StarRepoMessage">GitHub でリポジトリにスターをお願いします</system:String>
     <system:String x:Key="UnlockPremiumButton">プレミアムを解除</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">プレミアム機能の解除に成功しました！</system:String>
     <system:String x:Key="PremiumPurchaseFailed">購入に失敗しました。もう一度お試しください。</system:String>

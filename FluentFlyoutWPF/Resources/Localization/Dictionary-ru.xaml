@@ -122,7 +122,7 @@
 Примечание: FluentFlyout имеет открытый исходный код и все премиум-функции доступны бесплатно при ручной установки с GitHub. Однако устанавливать обновления для FluentFlyout вам придётся так же вручную.</system:String>
     <system:String x:Key="PremiumLockedMessage">Эта функция является частью премиум-пакета</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Все премиум-функции разблокированы. Спасибо за вашу поддержку!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">В версиях, скачанных с GitHub или собранных самостоятельно, премиум-функции активированы</system:String>
+    <system:String x:Key="StarRepoMessage">Пожалуйста, поставьте звезду репозиторию на GitHub</system:String>
     <system:String x:Key="UnlockPremiumButton">Получить премиум</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">Премиум успешно получен!</system:String>
     <system:String x:Key="PremiumPurchaseFailed">Ошибка при покупке. Попробуйте ещё раз.</system:String>

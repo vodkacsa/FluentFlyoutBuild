@@ -119,7 +119,7 @@ veya Microsoft Store'da yorum bırakın!</system:String>
 Not: Açık kaynaklı bir proje olduğundan, bu özellikler GitHub'daki manuel yükleyici aracılığıyla da ücretsiz olarak kullanılabilir. Tek dezavantajı, güncellemelerin ve yüklemenin manuel olarak yapılması gerekmesidir.</system:String>
     <system:String x:Key="PremiumLockedMessage">Bu özellik premium paketin bir parçasıdır</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Premium özellikler açıldı. Desteğiniz için teşekkür ederiz!</system:String>
-    <system:String x:Key="PremiumGitHubMessage">Premium özellikler GitHub/kendi derlediğiniz sürümler için açıktır</system:String>
+    <system:String x:Key="StarRepoMessage">Lütfen GitHub’da depoya yıldız verin</system:String>
     <system:String x:Key="UnlockPremiumButton">Premium'un kilidini açın</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">Premium başarıyla açıldı!</system:String>
     <system:String x:Key="PremiumPurchaseFailed">Satın alma işlemi başarısız oldu. Lütfen tekrar deneyin.</system:String>

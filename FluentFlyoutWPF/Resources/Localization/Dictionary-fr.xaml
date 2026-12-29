@@ -61,7 +61,7 @@ masque les options de répétition, de lecture aléatoire et les informations du
 Note : En tant que projet open source, ces fonctionnalités sont également disponibles gratuitement via le programme d'installation manuel sur GitHub. Le seul inconvénient est que les mises à jour et l'installation doivent être effectuées manuellement.</system:String>
     <system:String x:Key="PremiumLockedMessage">Cette fonctionnalité fait partie du pack premium</system:String>
     <system:String x:Key="PremiumUnlockedMessage">Fonctionnalités Premium débloquées. Merci pour votre soutien !</system:String>
-    <system:String x:Key="PremiumGitHubMessage">Les fonctionnalités premium sont débloquées pour les versions GitHub/auto-compilées</system:String>
+    <system:String x:Key="StarRepoMessage">Merci de donner une étoile au dépôt sur GitHub</system:String>
     <system:String x:Key="UnlockPremiumButton">Débloquer Premium</system:String>
     <system:String x:Key="PremiumPurchaseSuccess">Premium débloqué avec succès !</system:String>
     <system:String x:Key="PremiumPurchaseFailed">Achat échoué. Veuillez réessayer.</system:String>
